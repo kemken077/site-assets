@@ -1,0 +1,28 @@
+{
+  "name": "site-assets",
+  "version": "0.1.0",
+  "description": "Extract and analyze assets (images, icons, fonts, scripts, libraries, animations) from a website URL or a local folder.",
+  "type": "module",
+  "bin": {
+    "site-assets": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "scan": "node dist/cli.js",
+    "test:collins": "node dist/cli.js https://wearecollins.com/ -o report.html --json data.json --download assets"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "playwright": "^1.48.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
